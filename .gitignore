@@ -1,0 +1,5 @@
+/bin/
+*.exe
+.env
+coverage.out
+.DS_Store
